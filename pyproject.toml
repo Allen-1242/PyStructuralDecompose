@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structuraldecompose"
+version = "0.1.0"
+description = "Decomposes a level-shifted time series into trend, seasonality and remainder"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Allen Sunny" }]
+dependencies = ["numpy", "ruptures", "statsmodels"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/Allen-1242/PyStructuralDecompose"
+"R package" = "https://github.com/Allen-1242/StructuralDecompose"
+
+[tool.setuptools.packages.find]
+where = ["src"]
